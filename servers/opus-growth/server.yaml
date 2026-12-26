@@ -1,0 +1,22 @@
+name: opus-growth
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - advertising
+    - analytics
+    - remote
+about:
+  title: Opus Growth
+  description: Report on and manage Google Ads, Meta Ads, Microsoft Advertising, TikTok, LinkedIn and other ad accounts, plus Google Analytics, Search Console and Tag Manager. Campaign, budget, bid and targeting changes return a preview first and apply only when confirmed
+  icon: https://www.google.com/s2/favicons?domain=opus-growth.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.opus-growth.com/mcp
+oauth:
+  - provider: opus-growth
+    secret: opus-growth.personal_access_token
+    env: OPUS_GROWTH_PERSONAL_ACCESS_TOKEN
